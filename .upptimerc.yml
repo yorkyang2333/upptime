@@ -11,8 +11,6 @@ sites:
     url: https://www.google.com
   - name: GitHub
     url: https://github.com
-  - name: Microsoft
-    url: https://microsoft.com
   - name: Vercel
     url: https://vercel.com
 
